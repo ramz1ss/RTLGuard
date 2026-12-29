@@ -1,0 +1,9 @@
+{
+  "checkout": {
+    "title": "Complete your order",
+    "greeting": "Welcome, {{name}}",
+    "total": "Total: {amount} JOD",
+    "pay": "Pay now",
+    "back": "Back to cart"
+  }
+}

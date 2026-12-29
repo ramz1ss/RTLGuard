@@ -1,0 +1,8 @@
+{
+  "checkout": {
+    "title": "إتمام الطلب",
+    "greeting": "أهلًا، {{name}}",
+    "total": "المجموع: {price} د.أ",
+    "pay": "Pay now"
+  }
+}

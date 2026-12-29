@@ -1,0 +1,17 @@
+{
+  "name": "ramziss-rtlguard",
+  "version": "0.1.0",
+  "description": "Compare English and Arabic JSON messages, check RTL markup and flag CSS that may need mirroring. Includes a local bilingual HTML report.",
+  "author": {
+    "name": "RAMZISS"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "rtlguard",
+    "arabic-localization",
+    "rtl-layout"
+  ],
+  "repository": "https://github.com/ramz1ss/RTLGuard",
+  "homepage": "https://github.com/ramz1ss/RTLGuard"
+}

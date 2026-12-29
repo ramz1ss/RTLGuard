@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="28" viewBox="0 0 172 28" role="img" aria-label="PLUGIN Grok Build">
+<title>PLUGIN Grok Build</title>
+<rect width="172" height="28" rx="6" fill="#19191e"/>
+<path fill="#ae142b" d="M70 0h96q6 0 6 6v16q0 6-6 6H70Z"/>
+<g fill="white" font-family="DejaVu Sans, Verdana, sans-serif" font-weight="bold" text-anchor="middle">
+<text x="35" y="18" font-size="10" letter-spacing=".6">PLUGIN</text>
+<text x="121" y="18" font-size="11">Grok Build</text>
+</g>
+</svg>
